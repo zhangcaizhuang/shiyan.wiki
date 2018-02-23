@@ -1,1 +1,1 @@
-Welcome to the shiyan wiki!
+什么东西啊
